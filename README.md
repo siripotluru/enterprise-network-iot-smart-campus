@@ -30,7 +30,7 @@ Designed and simulated an Enterprise Network and Smart Campus environment using 
 - End-to-end connectivity testing
 
 ## Project Documentation
-Refer to `Project_Report.pdf` for detailed design, configurations, screenshots and results.
+Refer to enterprise-Network-IoT-Design.docx for detailed design, configurations, screenshots and results.
 
 ## Author
 ECE Undergraduate | Aspiring Network Engineer
